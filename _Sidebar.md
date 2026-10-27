@@ -2,3 +2,5 @@
 - [EBoard](EBoard)
   - President
   - [Vice President](Vice-President)
+- Security Development
+- Vulnerability Research
