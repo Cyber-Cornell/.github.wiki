@@ -1,6 +1,14 @@
 - [Home](Home)
-- [EBoard](EBoard)
-  - President
-  - [Vice President](Vice-President)
+- Admin
+  - [EBoard](EBoard)
+    - President
+    - [Vice President](Vice-President)
+    - Treasurer
+    - Secretary
+    - SecDev Director
+    - VR Director
+    - Advisor
+  - Annual Schedule
 - Security Development
 - Vulnerability Research
+- Embedded Security
