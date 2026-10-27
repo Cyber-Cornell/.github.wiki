@@ -1,3 +1,3 @@
 - [EBoard](EBoard)
   - President
-  - [Vice President](Vice President)
+  - [Vice President](Vice-President)
